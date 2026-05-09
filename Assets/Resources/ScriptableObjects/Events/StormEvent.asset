@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fc6e02190239d4b8785cb08f15390e, type: 3}
+  m_Name: StormEvent
+  m_EditorClassIdentifier: 
+  EventName: "\u66B4\u98CE\u9AA4\u96E8"
+  RequiredTerrain: 0
+  RequiredWeather: 2
+  EventIllustration: {fileID: 0}
+  OptionIcon: {fileID: 0}
+  BackgroundOverride: {fileID: 0}
+  Description: "\u5929\u7A7A\u7A81\u7136\u6697\u4E86\u4E0B\u6765\uFF0C\u5927\u9897\u96E8\u70B9\u7838\u5728\u8F66\u9876\u4E0A\u3002"
+  ResultSummary: "\u98DF\u7269\u88AB\u6DCB\u6E7F\uFF0C\u4F46\u5927\u5BB6\u6324\u5728\u4E00\u8D77\u53D6\u6696\uFF0C\u5FC3\u60C5\u53CD\u800C\u6E29\u6696\u4E86\u4E9B\u3002"
+  ResourceEffectNote: "\u852C\u83DC -1"
+  MoodEffectNote: "\u5FC3\u60C5 +1"

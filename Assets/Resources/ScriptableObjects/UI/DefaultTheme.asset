@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d353c2b508f0a874d81f1fea928e5b0a, type: 3}
+  m_Name: DefaultTheme
+  m_EditorClassIdentifier: 
+  ThemeName: "\u9ED8\u8BA4"
+  GlobalFont: {fileID: 0}
+  ViewThemes:
+  - ViewMode: 0
+    BackgroundSprite: {fileID: 0}
+    PrimaryColor: {r: 0.85, g: 0.72, b: 0.55, a: 1}
+    SecondaryColor: {r: 0.6, g: 0.45, b: 0.3, a: 1}
+    PanelBgColor: {r: 0.15, g: 0.1, b: 0.08, a: 0.7}
+    TitleFontSize: 24
+    BodyFontSize: 16
+  - ViewMode: 1
+    BackgroundSprite: {fileID: 0}
+    PrimaryColor: {r: 0.55, g: 0.72, b: 0.85, a: 1}
+    SecondaryColor: {r: 0.35, g: 0.5, b: 0.65, a: 1}
+    PanelBgColor: {r: 0.05, g: 0.08, b: 0.15, a: 0.7}
+    TitleFontSize: 24
+    BodyFontSize: 16
+  - ViewMode: 2
+    BackgroundSprite: {fileID: 0}
+    PrimaryColor: {r: 0.7, g: 0.65, b: 0.5, a: 1}
+    SecondaryColor: {r: 0.5, g: 0.45, b: 0.35, a: 1}
+    PanelBgColor: {r: 0.1, g: 0.1, b: 0.08, a: 0.8}
+    TitleFontSize: 24
+    BodyFontSize: 16
+  - ViewMode: 3
+    BackgroundSprite: {fileID: 0}
+    PrimaryColor: {r: 0.9, g: 0.7, b: 0.4, a: 1}
+    SecondaryColor: {r: 0.6, g: 0.4, b: 0.2, a: 1}
+    PanelBgColor: {r: 0.08, g: 0.05, b: 0.02, a: 0.8}
+    TitleFontSize: 24
+    BodyFontSize: 16
+  ButtonBgSprite: {fileID: 0}
+  PanelBorderSprite: {fileID: 0}
+  DividerSprite: {fileID: 0}
+  DangerColor: {r: 1, g: 0, b: 0, a: 1}
+  SafeColor: {r: 0, g: 1, b: 0, a: 1}
+  NeutralColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}

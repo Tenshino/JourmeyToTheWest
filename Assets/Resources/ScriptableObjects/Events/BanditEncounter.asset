@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28fc6e02190239d4b8785cb08f15390e, type: 3}
+  m_Name: BanditEncounter
+  m_EditorClassIdentifier: 
+  EventName: "\u8DEF\u9047\u52AB\u532A"
+  RequiredTerrain: 4
+  RequiredWeather: 0
+  EventIllustration: {fileID: 0}
+  OptionIcon: {fileID: 0}
+  BackgroundOverride: {fileID: 0}
+  Description: "\u524D\u65B9\u5C18\u571F\u98DE\u626C\uFF0C\u51E0\u4E2A\u6301\u5200\u7684\u6C49\u5B50\u62E6\u4F4F\u4E86\u53BB\u8DEF\u3002"
+  ResultSummary: "\u4EA4\u51FA\u90E8\u5206\u7269\u8D44\u540E\u5BF9\u65B9\u653E\u884C\uFF0C\u4F46\u4E5F\u7B97\u7834\u8D22\u6D88\u707E\u3002"
+  ResourceEffectNote: "\u9762\u7C89 -2, \u8089 -1"
+  MoodEffectNote: "\u5FC3\u60C5 -2"

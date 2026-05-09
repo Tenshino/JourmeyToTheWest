@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2633d1cec781774c914be2aac006fa6, type: 3}
+  m_Name: DefaultEnvironment
+  m_EditorClassIdentifier: 
+  WeatherVisuals:
+  - Weather: 0
+    BackgroundSprite: {fileID: 0}
+    WeatherEffectSprite: {fileID: 0}
+    SkyColor: {r: 0.53, g: 0.81, b: 0.98, a: 1}
+    AmbientColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    FlavorText: "\u6674\u7A7A\u4E07\u91CC"
+  - Weather: 1
+    BackgroundSprite: {fileID: 0}
+    WeatherEffectSprite: {fileID: 0}
+    SkyColor: {r: 0.7, g: 0.75, b: 0.8, a: 1}
+    AmbientColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    FlavorText: "\u5927\u98CE\u547C\u5578"
+  - Weather: 2
+    BackgroundSprite: {fileID: 0}
+    WeatherEffectSprite: {fileID: 0}
+    SkyColor: {r: 0.45, g: 0.5, b: 0.55, a: 1}
+    AmbientColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    FlavorText: "\u6DC5\u6DC5\u6CA5\u6CA5"
+  - Weather: 3
+    BackgroundSprite: {fileID: 0}
+    WeatherEffectSprite: {fileID: 0}
+    SkyColor: {r: 0.85, g: 0.88, b: 0.92, a: 1}
+    AmbientColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    FlavorText: "\u96EA\u82B1\u7EB7\u98DE"
+  - Weather: 4
+    BackgroundSprite: {fileID: 0}
+    WeatherEffectSprite: {fileID: 0}
+    SkyColor: {r: 0.6, g: 0.62, b: 0.65, a: 1}
+    AmbientColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    FlavorText: "\u9634\u4E91\u5BC6\u5E03"
+  TerrainVisuals:
+  - Terrain: 0
+    GroundSprite: {fileID: 0}
+    BackgroundSprite: {fileID: 0}
+    TravelSpeedMultiplier: 1.2
+    FlavorText: "\u4E00\u671B\u65E0\u9645\u7684\u8349\u539F"
+  - Terrain: 1
+    GroundSprite: {fileID: 0}
+    BackgroundSprite: {fileID: 0}
+    TravelSpeedMultiplier: 0.8
+    FlavorText: "\u5BC6\u6797\u5C0F\u9053"
+  - Terrain: 2
+    GroundSprite: {fileID: 0}
+    BackgroundSprite: {fileID: 0}
+    TravelSpeedMultiplier: 0.6
+    FlavorText: "\u5D07\u5C71\u5CFB\u5CAD"
+  - Terrain: 3
+    GroundSprite: {fileID: 0}
+    BackgroundSprite: {fileID: 0}
+    TravelSpeedMultiplier: 1
+    FlavorText: "\u6CBF\u6CB3\u800C\u884C"
+  - Terrain: 4
+    GroundSprite: {fileID: 0}
+    BackgroundSprite: {fileID: 0}
+    TravelSpeedMultiplier: 0.7
+    FlavorText: "\u8352\u6F20\u6208\u58C1"
+  SeasonVisuals:
+  - SeasonName: "\u6625"
+    FoliageColor: {r: 0.56, g: 0.83, b: 0.38, a: 1}
+    LightColor: {r: 1, g: 1, b: 1, a: 1}
+    DayLengthHours: 13
+    FlavorText: 
+  - SeasonName: "\u590F"
+    FoliageColor: {r: 0.18, g: 0.62, b: 0.24, a: 1}
+    LightColor: {r: 1, g: 1, b: 1, a: 1}
+    DayLengthHours: 15
+    FlavorText: 
+  - SeasonName: "\u79CB"
+    FoliageColor: {r: 0.82, g: 0.63, b: 0.2, a: 1}
+    LightColor: {r: 1, g: 1, b: 1, a: 1}
+    DayLengthHours: 11
+    FlavorText: 
+  - SeasonName: "\u51AC"
+    FoliageColor: {r: 0.75, g: 0.78, b: 0.72, a: 1}
+    LightColor: {r: 1, g: 1, b: 1, a: 1}
+    DayLengthHours: 9
+    FlavorText: 

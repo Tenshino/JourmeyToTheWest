@@ -1,0 +1,55 @@
+# ========== Unity Generated Folders ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+
+# ========== Unity Cache ==========
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+
+# ========== Auto-Generated VS / Rider / IDE Files ==========
+*.csproj
+*.unityproj
+*.sln
+*.sln.dotSettings
+*.DotSettings.user
+*.VC.db
+*.VC.opendb
+.vscode/
+.idea/
+*.tmproj
+
+# ========== OS Generated Files ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== Logs ==========
+*.log
+
+# ========== Builds ==========
+*.apk
+*.aab
+*.xcodeproj
+*.xcworkspace
+*.xcuserdatad
+*.ipa
+
+# ========== Crash Reports ==========
+crash.log
